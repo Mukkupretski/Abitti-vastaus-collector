@@ -5,14 +5,14 @@
 
 1. Vaihda koodiin kisan nimet oikein (melko alussa)
 2. Siirry "koesuoritukset"-välilehdelle abitissa
-3. Liitä skripti konsoliin 
+3. Liitä skripti selaimen konsoliin 
 4. Kun skripti on valmis, pidä konsoli vielä auki ja suorita seuraava skripti
 
 ### Kerää-vastaukset 
 
 Tämä käyttää edellisessä kohdassa saatua "window.abittiUuidt" -listaa
 
-1. Suorita koodi, saat tiedoston koneellesi.
+1. Suorita koodi selaimen konsolissa, saat tiedoston koneellesi.
 
 ### Kokoa-taulukko
 
